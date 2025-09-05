@@ -1,0 +1,11 @@
+* {
+    Margin: 0;
+    Padding: 0;
+    Box-sizing: border-box;
+}
+
+html{
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+}
